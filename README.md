@@ -12,6 +12,7 @@ ProductManagement/
 ├── Frontend/       # Angular SPA (Standalone Components, Signals, HttpClient)
 ├── docs/images     # README Angular screenshot
 └── README.md
+└── LICENSE
 ```
 
 ---
@@ -109,4 +110,6 @@ dotnet test
 
 
 ---
+## License
 
+This project is licensed under the [Apache License 2.0](LICENSE).
